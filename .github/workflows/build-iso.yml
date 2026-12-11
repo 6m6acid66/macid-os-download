@@ -1,0 +1,26 @@
+name: Build MACID_OS ISO
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build bootable ISO
+        run: |
+          chmod +x build.sh scripts/apkovl.sh
+          ./build.sh
+      - name: Upload ISO artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MACID_OS-x86_64-ISO
+          path: out/macid_os-x86_64.iso
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30

@@ -1,0 +1,8 @@
+alpine-base alpine-conf openrc busybox-openrc eudev udev-init-scripts udev-init-scripts-openrc
+doas bash nano less htop mc ncdu fastfetch
+util-linux util-linux-misc lsblk usbutils pciutils e2fsprogs dosfstools ntfs-3g parted efibootmgr
+iproute2 iputils bind-tools openssh openssh-client nmap-ncat curl wget
+xorg-server xinit xf86-input-libinput xf86-video-vesa mesa-dri-gallium mesa-egl
+openbox feh xterm font-dejavu font-noto-emoji
+gtk+3.0 py3-gobject3 py3-cairo python3 adwaita-icon-theme
+dbus qemu-guest-agent spice-vdagent chafa
